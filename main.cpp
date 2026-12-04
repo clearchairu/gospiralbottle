@@ -8,12 +8,6 @@ void reverse_text() {
     (void)rev;
 }
 
-void max_of_two() {
-    int a = 33, b = 57;
-    int m = (a > b) ? a : b;
-    (void)m;
-}
-
 void swap_values() {
     int a = 5, b = 11;
     int tmp = a;
@@ -31,19 +25,14 @@ void merge_text() {
 }
 
 extern "C" int brisk_grove();
-extern "C" void noble_cove();
-extern "C" void still_crescent();
-extern "C" void vivid_marble();
-extern "C" void eager_meadow();
+extern "C" void ivory_signal();
+extern "C" void lucid_lantern();
 
 int main() {
     reverse_text();
-    max_of_two();
     swap_values();
     merge_text();
-    noble_cove();
-    still_crescent();
-    vivid_marble();
-    eager_meadow();
+    ivory_signal();
+    lucid_lantern();
     return brisk_grove();
 }
